@@ -63,11 +63,11 @@
 
 <h3 align="left">🧲 Drop me a line:</h3>
 <div align="left">
-  <a href="mailto:sakshamwadhankar21@gmail.com"><img width="35px" src="assets/icons/gmail.png" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/saksham-wadhankar" target="_blank"><img width="35px" src="assets/icons/linkedin.png" alt="LinkedIn" /></a>
-  <a href="https://saksham.isadev.in/" target="_blank"><img width="35px" src="assets/icons/portfolio.png" alt="Portfolio" /></a>
-  <a href="https://github.com/sakshamwadhankar" target="_blank"><img width="35px" src="assets/icons/github.png" alt="GitHub" /></a>
-  <a href="https://huggingface.co/sakshamwadhankar21" target="_blank"><img width="35px" src="assets/icons/huggingface.png" alt="Hugging Face" /></a>
+  <a href="mailto:sakshamwadhankar21@gmail.com"><img width="35px" src="icons/gmail.png" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/saksham-wadhankar" target="_blank"><img width="35px" src="icons/linkedin.png" alt="LinkedIn" /></a>
+  <a href="https://saksham.isadev.in/" target="_blank"><img width="35px" src="icons/portfolio.png" alt="Portfolio" /></a>
+  <a href="https://github.com/sakshamwadhankar" target="_blank"><img width="35px" src="icons/github.png" alt="GitHub" /></a>
+  <a href="https://huggingface.co/sakshamwadhankar21" target="_blank"><img width="35px" src="icons/huggingface.png" alt="Hugging Face" /></a>
 </div>
 
 <br>
